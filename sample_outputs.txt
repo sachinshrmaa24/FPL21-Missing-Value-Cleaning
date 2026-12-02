@@ -1,0 +1,47 @@
+SAMPLE 1: Missing Values
+
+Input:
+6
+A 10
+A NA
+A 20
+B 30
+B NA
+B 50
+
+Output:
+Missing Values Filled: 2
+A: 15.00
+B: 40.00
+
+
+SAMPLE 2: No Missing Values
+
+Input:
+4
+B 20
+A 10
+B 40
+A 30
+
+Output:
+Missing Values Filled: 0
+A: 20.00
+B: 30.00
+
+
+SAMPLE 3: Multiple Missing Values
+
+Input:
+6
+X 10
+X NA
+X 15
+X NA
+Y 30
+Y NA
+
+Output:
+Missing Values Filled: 3
+X: 12.50
+Y: 30.00
